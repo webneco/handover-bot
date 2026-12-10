@@ -3,6 +3,7 @@
 **A Grok Bot that turns another bot's long chat into a short handover note, so you can continue fresh.**
 
 [![GitHub stars](https://img.shields.io/github/stars/webneco/handover-bot?style=social)](https://github.com/webneco/handover-bot/stargazers)
+[![Import Handover Bot](https://img.shields.io/badge/Grok%20Bot-Import%20Handover%20Bot-black)](https://x.ai/bot/5EuWJXt0z3NHTOn6Y0oIc)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 If Handover Bot saves you time, please star the repo. It helps others find it.
@@ -16,7 +17,7 @@ flowchart LR
 
 ## Quick start
 
-1. Open the template link `[template link: coming soon]` and choose **Add to Grok Bot**. Review what it carries (instructions and one skill), then add it. No connectors and no routines are needed.
+1. Open the [Handover Bot template](https://x.ai/bot/5EuWJXt0z3NHTOn6Y0oIc) and import it into your Grok Bot. Review what it carries (instructions and the handover skills), then add it. No connectors and no routines are needed.
 2. In Handover Bot, type:
 
    ```
