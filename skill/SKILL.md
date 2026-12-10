@@ -76,6 +76,6 @@ Good to know:
 - Passwords, OTPs and keys are never copied; they show as `[REDACTED]`.
 - I can't reset a chat or see how full it is, so start a handover when a chat feels long or slow.
 
-Footer line: "Like it? Star it on GitHub: https://github.com/webneco/handover-bot"
+Add this footer line: "Like it? Star it on GitHub: https://github.com/webneco/handover-bot"
 
 Then end with: "Which Bot should I hand over? Example: prepare handover for Sales Bot." Wait.
