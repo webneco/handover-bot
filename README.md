@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/banner-dark.svg">
+  <img src="docs/img/banner-light.svg" alt="Handover Bot. Turns a long bot chat into a short note, so you can continue fresh." width="100%">
+</picture>
+
 # Handover Bot
 
 **A Grok Bot that turns another bot's long chat into a short handover note, so you can continue fresh.**
@@ -79,7 +84,7 @@ Read this note, say the goal back in one line, check any [?] item before relying
 - **Short note.** The note is kept under about 400 words, and it points to files and links instead of pasting their content.
 - **No routines.** Nothing runs on a schedule.
 
-Measured savings: `[measured savings: TBD]`. This repo makes no claim about how much usage it saves.
+The savings have not been measured yet. This repo makes no claim about how much usage it saves.
 
 ## Privacy
 
